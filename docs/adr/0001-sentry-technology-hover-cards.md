@@ -2,7 +2,9 @@
 
 - **Status:** Accepted (implemented in `sentry-cards.js`)
 - **Date:** 2026-12-17
-- **Last updated:** 2026-12-17
+- **Last updated:** 2026-12-18
+- **Issue:** [#3](https://github.com/aharasymiw/spotlight/issues/3)
+- **PRs:** [#1](https://github.com/aharasymiw/spotlight/pull/1), [#6](https://github.com/aharasymiw/spotlight/pull/6)
 
 ## Context
 
@@ -307,3 +309,4 @@ Items 1–3 are resolved and kept for the reasoning. New open questions go here.
   it; the two page-load results are still cached as the ADR says). Turning the setting off now
   clears the caches, so requests aborted by the switch can't stay cached as failures after turning it
   back on. The scroll listener returns immediately unless a card is pending.
+- 2026-12-18: Linked to its issue (#3) and PRs (#1, #6), per ADR 0003. No change to the decision.

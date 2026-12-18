@@ -3,7 +3,8 @@
 - **Status:** Accepted (implemented in `content.js`, `onKeyDown` / `onKeyUp`)
 - **Date:** 2026-12-18
 - **Last updated:** 2026-12-18
-- **Issue:** [kunalsentry/spotlight#2](https://github.com/kunalsentry/spotlight/issues/2)
+- **Issue:** [#4](https://github.com/aharasymiw/spotlight/issues/4)
+- **PRs:** [#2](https://github.com/aharasymiw/spotlight/pull/2), [#6](https://github.com/aharasymiw/spotlight/pull/6)
 
 ## Context
 
@@ -21,7 +22,7 @@ Things that already use Esc:
 ### Constraints
 
 - Fast and lightweight: no new listeners, permissions, settings or storage.
-- Minimal change, and no conflicts with the open PRs (#1 Instant Zoom, #3 technology hover cards),
+- Minimal change, and no conflicts with the other open PRs (Instant Zoom, technology hover cards),
   which change `popup.html`, `popup.js`, `manifest.json`, `background.js` and parts of `README.md`.
 
 ## Decision
@@ -68,5 +69,7 @@ Things that already use Esc:
 
 ## Change log
 
-- 2026-12-18: Created (issue #2). One-press off, the Esc is kept from the page, no setting, not while
+- 2026-12-18: Created. One-press off, the Esc is kept from the page, no setting, not while
   recording a cue.
+- 2026-12-18: Linked to its issue (#4) and PRs (#2, #6), per ADR 0003. Removed references to
+  another repository's issue and PR numbers. No change to the decision.
