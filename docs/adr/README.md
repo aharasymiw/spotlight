@@ -46,5 +46,6 @@ open the PR first if you need to know its number before writing the ADR.
 | [0001](0001-sentry-technology-hover-cards.md) | Technology hover cards on Sentry | Accepted | [#3](https://github.com/aharasymiw/spotlight/issues/3) | [#1](https://github.com/aharasymiw/spotlight/pull/1), [#6](https://github.com/aharasymiw/spotlight/pull/6) |
 | [0002](0002-esc-turns-off-spotlight.md) | Esc turns off the spotlight | Accepted | [#4](https://github.com/aharasymiw/spotlight/issues/4) | [#2](https://github.com/aharasymiw/spotlight/pull/2), [#6](https://github.com/aharasymiw/spotlight/pull/6) |
 | [0003](0003-link-adrs-issues-and-prs.md) | Link ADRs, issues and PRs | Accepted | [#5](https://github.com/aharasymiw/spotlight/issues/5) | [#6](https://github.com/aharasymiw/spotlight/pull/6) |
+| [0004](0004-agent-notes-in-the-repo.md) | Agent notes in the repo | Accepted | [#7](https://github.com/aharasymiw/spotlight/issues/7) | [#8](https://github.com/aharasymiw/spotlight/pull/8) |
 
 <!-- adr-index:end -->
